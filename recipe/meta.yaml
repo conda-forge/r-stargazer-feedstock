@@ -3,7 +3,7 @@
 
 package:
   name: r-stargazer
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 208e9b48a11cf56ce142731c204f3d2bcb5b68719f84309a36362cd925414265
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
